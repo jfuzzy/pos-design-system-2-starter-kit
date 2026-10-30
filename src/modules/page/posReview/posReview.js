@@ -12,7 +12,7 @@ export default class posReview extends LightningElement {
     }
 
     get coursePlanHref() {
-        return linkHref(POS_NAVIGATION_LINKS_BY_ID.coursePlanSingle.path);
+        return linkHref(POS_NAVIGATION_LINKS_BY_ID.coursePlan.path);
     }
 
     get committeeHref() {
