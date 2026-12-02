@@ -10,11 +10,8 @@
             <div class="slds-var-m-vertical_medium">
                 <lightning-card>
                     <div slot="title" class="pos-card-title slds-m-top_medium">
-                        <span>Alerts</span>
+                        <span>Alerts (2)</span>
                     </div>
-                    <p class="slds-p-horizontal_large slds-var-m-vertical_large">
-                        The alerts default to showing all the fails and once they pass they are removed from the list.
-                    </p>
                     <div class="slds-grid slds-gutters slds-wrap">
                         <template for:each={alerts} for:item="alert">
                             <div key={alert.id} class="slds-col slds-size_1-of-1">
@@ -40,7 +37,7 @@
                             <span>Search and Add Courses</span>
                         </div>
                         <p class="slds-p-horizontal_small slds-var-m-vertical_medium">
-                        Search for courses and add them to your course plan with the Choose button. You can search for transfer courses, current courses and those you have already taken at OSU, and future courses you plan to take.
+                        Search for courses and add them to the <strong>Course Plan</strong> section with the Add button. You can search for transfer courses, current courses and those you have already taken at OSU, and future courses you plan to take.
                         </p>
                         <lightning-tabset>
                             <lightning-tab label="1. Transfer courses">
@@ -124,6 +121,7 @@
                         </lightning-tabset>
                     </lightning-card>
                 </div>
+                
                 <div class="slds-card-wrapper slds-var-m-bottom_medium">
                     <lightning-card>
                         <div slot="title" class="pos-card-title">
