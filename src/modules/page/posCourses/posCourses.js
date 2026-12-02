@@ -327,4 +327,15 @@ export default class posCourses extends LightningElement {
     get thesisCreditsAdded() {
         return sumCourseCredits(this.thesisCourses);
     }
+    /* Accordion section state management */
+    section = [];
+
+    handleSectionToggle(event) {
+        this.section = event.detail.openSections;
+    }
+
+    /* Show Required Courses */
+    get isDVisible() {
+    return this.totalCreditsAdded > 0;
+    }
 }

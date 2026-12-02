@@ -10,7 +10,9 @@
             </header>
         </div>
         <div class="slds-card__body slds-card__body_inner">
-            <p>{body}</p>
+            <lightning-formatted-rich-text
+                value={bodyHtml}>
+            </lightning-formatted-rich-text>
         </div>
         <div class="slds-card__footer slds-card__footer_inner slds-align_absolute-center">
             <div class="slds-align_absolute-center">

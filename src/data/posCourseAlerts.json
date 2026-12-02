@@ -1,23 +1,42 @@
 [
     {
-        "id": "no-alerts",
-        "header": "No alerts",
-        "body": "All requirements met",
-        "footer": "PASS",
-        "status": "pass"
-    },
-    {
-        "id": "minor-credits",
-        "header": "Minor (1) requires 15 credits",
-        "body": "Your total: 12 credits",
+        "id": "internship-credits",
+        "header": "Internship Credit Check",
+        "body": "For a 45-credit program of study, you can add six credits of internship. You have 9 credits of internship on your program of study. Above 45 credits, additional internship credits can be added.",
         "footer": "FAIL",
         "status": "fail"
     },
     {
-        "id": "option-credits",
-        "header": "Option (1) requires 12 credits",
-        "body": "Your total: 10 credits",
-        "footer": "MANUAL CHECK",
-        "status": "manual"
+        "id": "slash-credits",
+        "header": "Slash Credit Check",
+        "body": "Your Slash (4XX/5XX) Credit Total (23) must be less than 50% of your total credits (45) on your program of study.",
+        "footer": "FAIL",
+        "status": "fail"
+    },
+    {
+        "id": "required-courses",
+        "header": "Required Courses Check",
+        "body": ["You have not completed all required courses for your program of study.<br>",
+            "You must select courses to be on your program of study to fulfill the following requirement areas:<br>",
+            "Internship: <em>✔</em>",
+            "Public Health Requirements: <em>✔</em><br>",
+            "You have included:",
+            "Internship:",
+            "Select min 4 credits in Internship under IST.",
+            "H-539 (4 CR) <em>✔</em><br>",
+            "Public Health Requirements: Select min 12 credits in Required Core under any category.<br>",
+            "Required Core:",
+            "HHS-523 (4 CR) <em>✔</em>",
+            "HHS-524 (3 CR) <em>✔</em>",
+            "HHS-533 (2 CR) <em>✔</em>",
+            "HHS-534 (3 CR) <em>✔</em><br>",
+            "More information:",
+            "<a href='https://catalog.oregonstate.edu/college-departments/health/school-nutrition-public-health/public-health-mph-phd/#requirementstext' target='_blank'>Program Catalog Requirements</a>",
+            "<a href='https://catalog.oregonstate.edu/courses/h/' target='_blank'>H Elective Courses List</a>",
+            "<a href='https://catalog.oregonstate.edu/courses/hhs/' target='_blank'>HHS Elective Courses List</a>",
+            "<a href='https://health.oregonstate.edu/public-health/mph' target='_blank'>Program Curriculum Info</a>"
+        ],
+        "footer": "PASS",
+        "status": "pass"
     }
 ]

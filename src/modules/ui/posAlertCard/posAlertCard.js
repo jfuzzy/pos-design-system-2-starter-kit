@@ -37,4 +37,8 @@ export default class posAlertCard extends LightningElement {
     get statusAlternativeText() {
         return this.statusDetails.alternativeText;
     }
+
+    get bodyHtml() {
+        return Array.isArray(this.body) ? this.body.join('<br>') : this.body;
+    }
 }
