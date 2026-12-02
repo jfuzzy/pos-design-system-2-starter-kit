@@ -7,7 +7,7 @@ export default class coursePlacementSelect extends LightningElement {
 
     get buttonLabel() {
         const selectedOption = (this.options || []).find(option => option.value === this.value);
-        return selectedOption?.label ?? 'Add';
+        return selectedOption?.label ?? 'Add to Course Plan';
     }
 
     handleChange(event) {
