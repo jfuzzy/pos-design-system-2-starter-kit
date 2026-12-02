@@ -3,14 +3,14 @@
         <!-- Page Header -->
         <ui-posHeader class="slds col slds-size_4-of-4"></ui-posHeader>
         <!-- Left Navigation (3 of 12 columns) -->
-        <div class="slds-col slds-size_2-of-12 slds-p-horizontal_medium slds-show_small">
+        <div class="slds-col slds-size_1-of-1 slds-medium-size_3-of-12 slds-large-size_2-of-12 slds-p-horizontal_medium slds-show_small">
             <ui-posNavigation
                 current-page={currentPage}>
             </ui-posNavigation>
             <div class="slds-var-m-vertical_medium">
                 <lightning-card>
                     <div slot="title" class="pos-card-title slds-m-top_medium">
-                        <span>Alerts (2)</span>
+                        <span>Alerts</span>
                     </div>
                     <div class="slds-grid slds-gutters slds-wrap">
                         <template for:each={alerts} for:item="alert">
@@ -28,8 +28,8 @@
             </div>
         </div>
 
-        <!-- Main Content (8 of 12 columns) -->
-        <div class="slds-col slds-size_1-of-1 slds-p-horizontal_medium slds-large-size_10-of-12">
+        <!-- Main Content (10 of 12 columns) -->
+        <div class="slds-col slds-size_1-of-1 slds-p-horizontal_medium slds-medium-size_9-of-12 slds-large-size_10-of-12">
             <slot>
                 <div class="slds-card-wrapper slds-var-m-bottom_medium">
                     <lightning-card>
