@@ -17,7 +17,7 @@ const baseColumns = [
         label: 'Section',
         fieldName: 'placement',
         type: 'coursePlacement',
-        initialWidth: 300,
+        initialWidth: 200,
         typeAttributes: {
             value: { fieldName: 'placement' },
             rowId: { fieldName: 'id' },
